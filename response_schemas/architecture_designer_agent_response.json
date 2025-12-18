@@ -1,0 +1,79 @@
+{
+  "agent_name": "Architecture Designer Agent",
+  "agent_id": "6943f1fb4f5531c6f3c7408e",
+  "agent_purpose": "analyzer",
+  "description": "Analyzes problem statements and designs optimal agent architectures with component recommendations and token usage estimates",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "analysis": "string",
+      "findings": [
+        {
+          "title": "string",
+          "description": "string",
+          "severity": "string (low|medium|high)"
+        }
+      ],
+      "score": "number (optional, 0-100)",
+      "recommendations": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "analysis": "Comprehensive analysis of the provided data",
+      "findings": [
+        {
+          "title": "Key Finding 1",
+          "description": "Important observation",
+          "severity": "high"
+        }
+      ],
+      "score": 85,
+      "recommendations": [
+        "Consider optimizing X",
+        "Review Y for improvements"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Architecture Designer Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "architecture_pattern": "Single Agent",
+      "components": {
+        "agent_count": 1,
+        "knowledge_bases": 1,
+        "external_tools": [
+          "Zendesk"
+        ],
+        "sessions_estimated": 2000,
+        "rai_modules": [
+          "Retrieval Augmented Generation",
+          "External Tool Integration"
+        ]
+      },
+      "token_estimates": {
+        "input_tokens_per_request": 700,
+        "output_tokens_per_response": 300,
+        "monthly_token_usage": 2000000
+      },
+      "reasoning": "A single agent is sufficient because the main tasks are answering documentation-based queries and creating support tickets in Zendesk\u2014both within the scope of a unified workflow. The architecture needs one knowledge base for documentation and Zendesk integration as the external tool. Retrieval Augmented Generation ensures relevant knowledge retrieval, and External Tool Integration allows ticket creation. Estimated sessions and token usage are based on typical support bot volume and complexity."
+    },
+    "metadata": {
+      "agent_name": "Architecture Designer Agent",
+      "timestamp": "2024-06-16T06:33:41Z"
+    }
+  },
+  "test_timestamp": "2025-12-18T12:23:03.988087",
+  "test_passed": true
+}

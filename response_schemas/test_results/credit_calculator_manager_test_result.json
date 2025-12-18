@@ -1,0 +1,86 @@
+{
+  "agent_name": "Credit Calculator Manager",
+  "agent_id": "6943f2084f5531c6f3c74097",
+  "test_message": "I need a support bot that answers from docs and creates Zendesk tickets. Using GPT 5 Mini with 1000 monthly sessions",
+  "expected_purpose": "Orchestrate complete workflow and provide full credit estimate with architecture",
+  "timestamp": "2025-12-18T12:23:39.626106",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "problem_statement": "I need a support bot that answers from docs and creates Zendesk tickets. Using GPT 5 Mini with 1000 monthly sessions",
+      "architecture_design": {
+        "pattern": "Single Agent",
+        "components": {
+          "agent_count": 1,
+          "knowledge_bases": 1,
+          "external_tools": [
+            "Zendesk"
+          ],
+          "sessions_estimated": 1000
+        },
+        "token_estimates": {
+          "input_tokens_per_request": 600,
+          "output_tokens_per_response": 400,
+          "monthly_token_usage": 1000000
+        }
+      },
+      "cost_breakdown": {
+        "itemized_costs": [
+          {
+            "category": "Agent Creation",
+            "description": "Creation of 1 Support Bot agent",
+            "cost": 50,
+            "quantity": 1,
+            "unit_cost": 50
+          },
+          {
+            "category": "Knowledge Base",
+            "description": "Creation of 1 Knowledge Base (docs)",
+            "cost": 50,
+            "quantity": 1,
+            "unit_cost": 50
+          },
+          {
+            "category": "Tool Integration",
+            "description": "Zendesk API integration",
+            "cost": 20,
+            "quantity": 1,
+            "unit_cost": 20
+          },
+          {
+            "category": "Sessions",
+            "description": "1000 sessions per month",
+            "cost": 1,
+            "quantity": 1000,
+            "unit_cost": 0.001
+          },
+          {
+            "category": "Token Cost",
+            "description": "GPT-5 Mini usage: Estimated 1500 input tokens and 500 output tokens per session x 1000 sessions (1,500,000 input and 500,000 output tokens total)",
+            "cost": 125,
+            "quantity": 1,
+            "unit_cost": 125
+          }
+        ],
+        "summary": {
+          "one_time_costs": 120,
+          "monthly_costs": 126,
+          "total_estimated_monthly_credits": 126
+        }
+      },
+      "recommendations": [
+        "Consider monitoring ticket creation rates to optimize Zendesk API usage.",
+        "If knowledge base grows or multiple knowledge sources are needed, review architecture for horizontal scaling.",
+        "Token estimates are conservative; periodically reassess based on actual conversation complexity.",
+        "Implement caching for repeated queries to reduce token usage and costs."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Credit Calculator Manager",
+      "timestamp": "2024-06-14T19:29:44Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"problem_statement\": \"I need a support bot that answers from docs and creates Zendesk tickets. Using GPT 5 Mini with 1000 monthly sessions\",\n    \"architecture_design\": {\n      \"pattern\": \"Single Agent\",\n      \"components\": {\n        \"agent_count\": 1,\n        \"knowledge_bases\": 1,\n        \"external_tools\": [\"Zendesk\"],\n        \"sessions_estimated\": 1000\n      },\n      \"token_estimates\": {\n        \"input_tokens_per_request\": 600,\n        \"output_tokens_per_response\": 400,\n        \"monthly_token_usage\": 1000000\n      }\n    },\n    \"cost_breakdown\": {\n      \"itemized_costs\": [\n        {\n          \"category\": \"Agent Creation\",\n          \"description\": \"Creation of 1 Support Bot agent\",\n          \"cost\": 50,\n          \"quantity\": 1,\n          \"unit_cost\": 50\n        },\n        {\n          \"category\": \"Knowledge Base\",\n          \"description\": \"Creation of 1 Knowledge Base (docs)\",\n          \"cost\": 50,\n          \"quantity\": 1,\n          \"unit_cost\": 50\n        },\n        {\n          \"category\": \"Tool Integration\",\n          \"description\": \"Zendesk API integration\",\n          \"cost\": 20,\n          \"quantity\": 1,\n          \"unit_cost\": 20\n        },\n        {\n          \"category\": \"Sessions\",\n          \"description\": \"1000 sessions per month\",\n          \"cost\": 1,\n          \"quantity\": 1000,\n          \"unit_cost\": 0.001\n        },\n        {\n          \"category\": \"Token Cost\",\n          \"description\": \"GPT-5 Mini usage: Estimated 1500 input tokens and 500 output tokens per session x 1000 sessions (1,500,000 input and 500,000 output tokens total)\",\n          \"cost\": 125,\n          \"quantity\": 1,\n          \"unit_cost\": 125\n        }\n      ],\n      \"summary\": {\n        \"one_time_costs\": 120,\n        \"monthly_costs\": 126,\n        \"total_estimated_monthly_credits\": 126\n      }\n    },\n    \"recommendations\": [\n      \"Consider monitoring ticket creation rates to optimize Zendesk API usage.\",\n      \"If knowledge base grows or multiple knowledge sources are needed, review architecture for horizontal scaling.\",\n      \"Token estimates are conservative; periodically reassess based on actual conversation complexity.\",\n      \"Implement caching for repeated queries to reduce token usage and costs.\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Credit Calculator Manager\",\n    \"timestamp\": \"2024-06-14T19:29:44Z\"\n  }\n}"
+}

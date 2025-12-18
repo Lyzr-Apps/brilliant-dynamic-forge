@@ -1,0 +1,69 @@
+{
+  "agent_name": "Cost Estimator Agent",
+  "agent_id": "6943f1fb707dd1e4d8ed5ac6",
+  "test_message": "Based on 2 agents, 1 knowledge base, 1 tool integration, estimated 50,000 input tokens and 20,000 output tokens per month, 1000 monthly sessions, using GPT 5 Mini model - what is the total monthly cost?",
+  "expected_purpose": "Calculate costs using Lyzr pricing model",
+  "timestamp": "2025-12-18T12:23:08.993880",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "itemized_costs": [
+        {
+          "category": "Agent Creation",
+          "description": "Creation of 2 agents",
+          "cost": 100,
+          "quantity": 2,
+          "unit_cost": 50
+        },
+        {
+          "category": "Knowledge Base",
+          "description": "Creation of 1 knowledge base",
+          "cost": 50,
+          "quantity": 1,
+          "unit_cost": 50
+        },
+        {
+          "category": "Tool Integration",
+          "description": "Integration of 1 tool",
+          "cost": 20,
+          "quantity": 1,
+          "unit_cost": 20
+        },
+        {
+          "category": "Token Cost",
+          "description": "GPT 5 Mini - 50,000 input tokens",
+          "cost": 2.5,
+          "quantity": 50000,
+          "unit_cost": 5e-05
+        },
+        {
+          "category": "Token Cost",
+          "description": "GPT 5 Mini - 20,000 output tokens",
+          "cost": 4,
+          "quantity": 20000,
+          "unit_cost": 0.0002
+        },
+        {
+          "category": "Sessions",
+          "description": "1,000 sessions per month",
+          "cost": 1,
+          "quantity": 1000,
+          "unit_cost": 0.001
+        }
+      ],
+      "cost_summary": {
+        "one_time_costs": 170,
+        "monthly_costs": 7.5,
+        "total_estimated_monthly_credits": 7.5
+      },
+      "breakdown_by_model": "All token costs use GPT 5 Mini pricing: $0.05 per 1K input tokens and $0.20 per 1K output tokens."
+    },
+    "metadata": {
+      "agent_name": "Cost Estimator Agent",
+      "timestamp": "2024-06-12T22:55:16Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"itemized_costs\": [\n      {\n        \"category\": \"Agent Creation\",\n        \"description\": \"Creation of 2 agents\",\n        \"cost\": 100,\n        \"quantity\": 2,\n        \"unit_cost\": 50\n      },\n      {\n        \"category\": \"Knowledge Base\",\n        \"description\": \"Creation of 1 knowledge base\",\n        \"cost\": 50,\n        \"quantity\": 1,\n        \"unit_cost\": 50\n      },\n      {\n        \"category\": \"Tool Integration\",\n        \"description\": \"Integration of 1 tool\",\n        \"cost\": 20,\n        \"quantity\": 1,\n        \"unit_cost\": 20\n      },\n      {\n        \"category\": \"Token Cost\",\n        \"description\": \"GPT 5 Mini - 50,000 input tokens\",\n        \"cost\": 2.5,\n        \"quantity\": 50000,\n        \"unit_cost\": 0.00005\n      },\n      {\n        \"category\": \"Token Cost\",\n        \"description\": \"GPT 5 Mini - 20,000 output tokens\",\n        \"cost\": 4,\n        \"quantity\": 20000,\n        \"unit_cost\": 0.0002\n      },\n      {\n        \"category\": \"Sessions\",\n        \"description\": \"1,000 sessions per month\",\n        \"cost\": 1,\n        \"quantity\": 1000,\n        \"unit_cost\": 0.001\n      }\n    ],\n    \"cost_summary\": {\n      \"one_time_costs\": 170,\n      \"monthly_costs\": 7.5,\n      \"total_estimated_monthly_credits\": 7.5\n    },\n    \"breakdown_by_model\": \"All token costs use GPT 5 Mini pricing: $0.05 per 1K input tokens and $0.20 per 1K output tokens.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Cost Estimator Agent\",\n    \"timestamp\": \"2024-06-12T22:55:16Z\"\n  }\n}"
+}
